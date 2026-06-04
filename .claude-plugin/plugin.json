@@ -1,0 +1,15 @@
+{
+  "name": "claude-price-tools",
+  "version": "0.1.0",
+  "description": "Korean-friendly price comparison commands for Claude Code. Given a product URL or name, finds the cheapest seller across AliExpress KR, Coupang, 11st, Gmarket, Amazon, and eBay.",
+  "author": {
+    "name": "airforce1226"
+  },
+  "keywords": [
+    "shopping",
+    "price-comparison",
+    "korean",
+    "aliexpress",
+    "coupang"
+  ]
+}
